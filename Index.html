@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Millenial Store | Gadgets for Millennials</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+
+  <!-- HEADER / INTRO SECTION -->
+  <header>
+    <div class="logo">E-Millenial<span>Store</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#shop">Shop</a>
+    </nav>
+    <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <section id="home" class="intro">
+    <h1>Gadgets That Match Your Vibe.</h1>
+    <p>Quality gadgets for African millennials. Fast delivery, secure payment with Paystack.</p>
+    <a href="#shop" class="cta">Shop Now</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>E-Millenial Store is your one-stop shop for affordable, trendy gadgets — from earbuds to smartwatches. We curate products that fit your lifestyle, your hustle and your budget.</p>
+  </section>
+
+  <!-- SHOP SECTION -->
+  <section id="shop" class="shop">
+    <h2>Shop Products</h2>
+    <p class="subtitle">Tap Add to Cart to start shopping.</p>
+    <div id="productGrid" class="grid"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="logo">E-Millenial<span>Store</span></div>
+    <p>© 2026 E-Millenial Store. All rights reserved.</p>
+  </footer>
+
+  <!-- CART MODAL -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeCart">&times;</span>
+      <h2>Your Cart</h2>
+
+      <!-- A. Items -->
+      <div id="cartItems"></div>
+
+      <!-- B. User Details -->
+      <h3>Your Details</h3>
+      <form id="userForm" novalidate>
+        <input type="text" id="userName" placeholder="Full Name">
+        <small class="error" id="nameError"></small>
+        <input type="email" id="userEmail" placeholder="Email Address">
+        <small class="error" id="emailError"></small>
+        <input type="tel" id="userPhone" placeholder="Phone Number e.g. 08012345678">
+        <small class="error" id="phoneError"></small>
+      </form>
+
+      <!-- C. Total -->
+      <h3>Total: <span id="cartTotal">₦0</span></h3>
+
+      <!-- D. Actions -->
+      <div class="actions">
+        <button id="continueBtn">Continue Shopping</button>
+        <button id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUMMARY MODAL -->
+  <div id="summaryModal" class="modal">
+    <div class="modal-content">
+      <h2>Payment Successful ✅</h2>
+      <p id="summaryMessage"></p>
+      <div id="summaryItems"></div>
+      <button id="okBtn">Ok</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
